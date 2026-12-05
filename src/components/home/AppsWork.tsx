@@ -1,6 +1,7 @@
 import phones from "@/assets/around-app-phones.png";
 import ignitePhones from "@/assets/ignite-app-phones.png";
 import ekokoPhones from "@/assets/ekoko-app-phones.png";
+import jamPhones from "@/assets/jam-app-phones.png";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
 import { useT } from "@/i18n/LanguageContext";
@@ -42,6 +43,18 @@ export function AppsWork() {
           alt={t.appsWork.igniteImageAlt}
           width={1316}
           height={870}
+          loading="lazy"
+          className="mx-auto mt-8 h-auto w-full max-w-4xl object-contain"
+        />
+      </div>
+      <div className="mt-16 border-t border-border/60 pt-12">
+        <h3 dir="ltr" className="font-display text-3xl font-semibold text-foreground md:text-4xl">{t.appsWork.jamTitle}</h3>
+        <p className="mt-2 text-muted-foreground">{t.appsWork.jamSubtitle}</p>
+        <img
+          src={jamPhones}
+          alt={t.appsWork.jamImageAlt}
+          width={1280}
+          height={855}
           loading="lazy"
           className="mx-auto mt-8 h-auto w-full max-w-4xl object-contain"
         />

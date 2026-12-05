@@ -11,6 +11,7 @@ const clients = [
   { name: "VenYa", url: "https://venyadom.com/" },
   { name: "Amer Central AC", url: "https://amercentralac.com/" },
   { name: "The Spot Network", url: "https://thespot-network.com/" },
+  { name: "JAM Groovebox", url: "https://jamgroovebox.com/" },
   { name: "NEXT", url: "https://dark-amber-foundation.lovable.app/en" },
 ];
 

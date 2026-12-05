@@ -18,6 +18,7 @@ const clients = [
   "Spock",
   "Woohoo",
   "Nsteria",
+  "JAM Groovebox",
 ];
 
 /** Words never used for a monogram. */

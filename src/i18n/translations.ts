@@ -438,6 +438,9 @@ export const en = {
     igniteTitle: "Ignite",
     igniteSubtitle: "Sign in · Admin bookings · Promoter view",
     igniteImageAlt: "Three Ignite app screens side by side: sign in, admin bookings dashboard and promoter view",
+    jamTitle: "JAM Groovebox",
+    jamSubtitle: "Drums · Main mix · Arp & keys",
+    jamImageAlt: "Three JAM Groovebox app screens side by side: drum pads, main mix controls and arp keyboard",
   },
   media: {
     eyebrow: "Studio output",
@@ -1047,6 +1050,9 @@ export const ar: Translations = {
     igniteTitle: "Ignite",
     igniteSubtitle: "تسجيل الدخول · حجوزات المدير · واجهة المروّج",
     igniteImageAlt: "ثلاث شاشات لتطبيق Ignite جنبًا إلى جنب: تسجيل الدخول ولوحة حجوزات المدير وواجهة المروّج",
+    jamTitle: "JAM Groovebox",
+    jamSubtitle: "الطبول · المزج الرئيسي · الأربيجيو ولوحة المفاتيح",
+    jamImageAlt: "ثلاث شاشات لتطبيق JAM Groovebox جنبًا إلى جنب: لوحات الطبول وأدوات المزج الرئيسية ولوحة مفاتيح الأربيجيو",
   },
   media: {
     eyebrow: "إنتاج الاستوديو",
