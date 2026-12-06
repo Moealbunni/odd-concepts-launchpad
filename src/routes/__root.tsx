@@ -131,6 +131,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
           name: siteConfig.name,
+          legalName: "ODD CONCEPTS TALENTS AND EVENTS FZ-LLC",
           description: siteConfig.seo.defaultDescription,
           email: siteConfig.email,
           telephone: "+971564808748",

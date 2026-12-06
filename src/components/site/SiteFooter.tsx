@@ -22,7 +22,6 @@ function WhatsAppGlyph({ className }: { className?: string }) {
 
 export function SiteFooter() {
   const t = useT();
-  const year = new Date().getFullYear();
   return (
     <footer className="mt-24 border-t border-border bg-background">
       <Container className="py-16 pb-28 md:pb-24">
@@ -122,8 +121,13 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-12 border-t border-border pt-6">
-          <p className="text-xs text-muted-foreground">
-            © {year} {siteConfig.name}. {t.footer.rightsReserved}
+          <p className="text-xs leading-relaxed text-muted-foreground break-words" dir="ltr">
+            Odd Concepts Digital is a brand of ODD CONCEPTS TALENTS AND EVENTS FZ-LLC · RAKEZ licence 47035374 · SFFO0801, Compass Building, Al Shohada Road, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, UAE ·{" "}
+            <a href={`mailto:${siteConfig.email}`} className="break-all hover:text-foreground">{siteConfig.email}</a> ·{" "}
+            <a href={siteConfig.phoneUrl} className="whitespace-nowrap hover:text-foreground">{siteConfig.whatsappDisplay}</a>
+          </p>
+          <p className="mt-3 text-xs text-muted-foreground">
+            © 2026 ODD CONCEPTS TALENTS AND EVENTS FZ-LLC (Odd Concepts Digital). {t.footer.rightsReserved}
           </p>
         </div>
       </Container>
