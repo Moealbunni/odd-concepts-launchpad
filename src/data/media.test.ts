@@ -54,18 +54,22 @@ describe("Work media organization", () => {
       assert.equal(getGroup(item), "reels");
     }
   });
-  test("the three Spock videos are reels: one venue promo, two event artworks", () => {
+  test("the four Spock videos are reels: one venue promo, three event artworks", () => {
     const venue = mediaItems.find((media) => media.id === "m-spockvenue");
     const artwork = mediaItems.find((media) => media.id === "m-spockartwork");
     const artwork2 = mediaItems.find((media) => media.id === "m-spockartwork2");
-    if (!venue || !artwork || !artwork2) throw new Error("Missing Spock entries");
+    const artwork3 = mediaItems.find((media) => media.id === "m-spockartwork3");
+    if (!venue || !artwork || !artwork2 || !artwork3) throw new Error("Missing Spock entries");
     assert.equal(venue.category, "venuePromos");
     assert.equal(artwork.category, "eventArtwork");
     assert.equal(artwork2.category, "eventArtwork");
+    assert.equal(artwork3.category, "eventArtwork");
     for (const item of [venue, artwork, artwork2]) {
       assert.equal(item.ratio, 720 / 1280);
       assert.equal(getGroup(item), "reels");
     }
+    assert.equal(artwork3.ratio, 1080 / 1920);
+    assert.equal(getGroup(artwork3), "reels");
   });
   test("the Spot DR ad is a portrait reel in Venue Promos", () => {
     const item = mediaItems.find((media) => media.id === "m-spotdr");
