@@ -122,6 +122,8 @@ import vNatUae from "@/assets/media/national_day_uae.mp4.asset.json";
 import pNatUae from "@/assets/media/national_day_uae.jpg.asset.json";
 import vSpotDr from "@/assets/media/spot_dr_ad.mp4.asset.json";
 import pSpotDr from "@/assets/media/spot_dr_ad.jpg.asset.json";
+import vSpockNewYear from "@/assets/media/spock_new_year_venue.mp4.asset.json";
+import pSpockNewYear from "@/assets/media/spock_new_year_venue.jpg.asset.json";
 
 export type MediaGroup = "cinematic" | "reels";
 export type MediaCategory = "ads" | "storytelling" | "promos" | "venuePromos" | "avatar" | "videoEdits" | "eventArtwork" | "viral" | "shoots" | "musicVideo" | "musicPromo" | "viralHooks" | "motionGraphics" | "nationalDay";
@@ -195,6 +197,7 @@ export const mediaItems: MediaItem[] = [
   { id: "m-musicpromo3", title: "Music Promo III", ratio: 1920 / 1080, category: "musicPromo", videoUrl: vMusicPromo3.url, posterUrl: pMusicPromo3.url },
   { id: "m-spockvenue", title: "Spock — Venue Promo", ratio: 720 / 1280, category: "venuePromos", videoUrl: vSpockVenue.url, posterUrl: pSpockVenue.url },
   { id: "m-spotdr", title: "The Spot — Venue Promo", ratio: 1080 / 1920, category: "venuePromos", videoUrl: vSpotDr.url, posterUrl: pSpotDr.url },
+  { id: "m-spocknewyear", title: "Spock — New Year Venue Promo", ratio: 720 / 1280, category: "venuePromos", videoUrl: vSpockNewYear.url, posterUrl: pSpockNewYear.url },
   { id: "m-spockartwork", title: "Spock — Event Artwork", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork.url, posterUrl: pSpockArtwork.url },
   { id: "m-spockartwork2", title: "Spock — Event Artwork II", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork2.url, posterUrl: pSpockArtwork2.url },
   { id: "m-spockartwork3", title: "Spock — Event Artwork III", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vSpockArtwork3.url, posterUrl: pSpockArtwork3.url },
