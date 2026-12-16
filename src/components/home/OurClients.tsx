@@ -20,6 +20,7 @@ const clients = [
   "Nsteria",
   "JAM Groovebox",
   "Gypsy Disco",
+  "Object1",
 ];
 
 /** Words never used for a monogram. */

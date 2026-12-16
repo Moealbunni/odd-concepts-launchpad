@@ -79,3 +79,6 @@
 
 - [x] Add the uploaded Spock flyer video as Event Artwork II under Work > Reels.
 - [x] Verify it plays in English/Arabic on desktop and phone with no sideways overflow.
+
+- [x] Add Object1 to Our Clients and four videos to a Real Estate Ads section in Reels.
+- [x] Verify playback and English/Arabic layouts, then publish.

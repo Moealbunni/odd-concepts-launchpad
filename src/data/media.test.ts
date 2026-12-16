@@ -14,7 +14,7 @@ describe("Work media organization", () => {
   });
   test("matching reel categories stay together in the requested order", () => {
     assert.deepEqual(getMediaSections("reels").map((section) => section.category), [
-      "promos", "venuePromos", "eventArtwork", "viralHooks", "viral", "shoots", "avatar", "videoEdits", "motionGraphics", "nationalDay",
+      "promos", "venuePromos", "realEstateAds", "eventArtwork", "viralHooks", "viral", "shoots", "avatar", "videoEdits", "motionGraphics", "nationalDay",
     ]);
   });
   test("company and venue promos are separate", () => {
@@ -97,6 +97,14 @@ describe("Work media organization", () => {
     assert.deepEqual(section?.items.map((item) => item.id), ["m-natlebanon", "m-natuae"]);
     for (const item of section?.items ?? []) {
       assert.ok(item.ratio < 1);
+      assert.equal(getGroup(item), "reels");
+    }
+  });
+  test("all four real estate ads are portrait reels in their own section", () => {
+    const section = getMediaSections("reels").find((entry) => entry.category === "realEstateAds");
+    assert.deepEqual(section?.items.map((item) => item.id), ["m-reintro", "m-re1ctrl", "m-reorionsky", "m-reetihad"]);
+    for (const item of section?.items ?? []) {
+      assert.equal(item.ratio, 1080 / 1920);
       assert.equal(getGroup(item), "reels");
     }
   });

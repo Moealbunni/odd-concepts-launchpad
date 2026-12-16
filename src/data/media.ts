@@ -124,9 +124,17 @@ import vSpotDr from "@/assets/media/spot_dr_ad.mp4.asset.json";
 import pSpotDr from "@/assets/media/spot_dr_ad.jpg.asset.json";
 import vSpockNewYear from "@/assets/media/spock_new_year_venue.mp4.asset.json";
 import pSpockNewYear from "@/assets/media/spock_new_year_venue.jpg.asset.json";
+import vRealEstateIntro from "@/assets/media/real_estate_intro.mp4.asset.json";
+import pRealEstateIntro from "@/assets/media/real_estate_intro.jpg.asset.json";
+import v1Ctrl from "@/assets/media/1ctrl_dlrc.mp4.asset.json";
+import p1Ctrl from "@/assets/media/1ctrl_dlrc.jpg.asset.json";
+import vOrionSky from "@/assets/media/orionsky_jvc.mp4.asset.json";
+import pOrionSky from "@/assets/media/orionsky_jvc.jpg.asset.json";
+import vEtihadRail from "@/assets/media/etihad_rail_al_reem_web.mp4.asset.json";
+import pEtihadRail from "@/assets/media/etihad_rail_al_reem.jpg.asset.json";
 
 export type MediaGroup = "cinematic" | "reels";
-export type MediaCategory = "ads" | "storytelling" | "promos" | "venuePromos" | "avatar" | "videoEdits" | "eventArtwork" | "viral" | "shoots" | "musicVideo" | "musicPromo" | "viralHooks" | "motionGraphics" | "nationalDay";
+export type MediaCategory = "ads" | "storytelling" | "promos" | "venuePromos" | "realEstateAds" | "avatar" | "videoEdits" | "eventArtwork" | "viral" | "shoots" | "musicVideo" | "musicPromo" | "viralHooks" | "motionGraphics" | "nationalDay";
 
 export type MediaItem = {
   id: string;
@@ -198,6 +206,10 @@ export const mediaItems: MediaItem[] = [
   { id: "m-spockvenue", title: "Spock — Venue Promo", ratio: 720 / 1280, category: "venuePromos", videoUrl: vSpockVenue.url, posterUrl: pSpockVenue.url },
   { id: "m-spotdr", title: "The Spot — Venue Promo", ratio: 1080 / 1920, category: "venuePromos", videoUrl: vSpotDr.url, posterUrl: pSpotDr.url },
   { id: "m-spocknewyear", title: "Spock — New Year Venue Promo", ratio: 720 / 1280, category: "venuePromos", videoUrl: vSpockNewYear.url, posterUrl: pSpockNewYear.url },
+  { id: "m-reintro", title: "Real Estate Intro", ratio: 1080 / 1920, category: "realEstateAds", videoUrl: vRealEstateIntro.url, posterUrl: pRealEstateIntro.url },
+  { id: "m-re1ctrl", title: "1CTRL — DLRC", ratio: 1080 / 1920, category: "realEstateAds", videoUrl: v1Ctrl.url, posterUrl: p1Ctrl.url },
+  { id: "m-reorionsky", title: "OrionSky — JVC", ratio: 1080 / 1920, category: "realEstateAds", videoUrl: vOrionSky.url, posterUrl: pOrionSky.url },
+  { id: "m-reetihad", title: "Etihad Rail — Al Reem", ratio: 1080 / 1920, category: "realEstateAds", videoUrl: vEtihadRail.url, posterUrl: pEtihadRail.url },
   { id: "m-spockartwork", title: "Spock — Event Artwork", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork.url, posterUrl: pSpockArtwork.url },
   { id: "m-spockartwork2", title: "Spock — Event Artwork II", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork2.url, posterUrl: pSpockArtwork2.url },
   { id: "m-spockartwork3", title: "Spock — Event Artwork III", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vSpockArtwork3.url, posterUrl: pSpockArtwork3.url },
@@ -211,7 +223,7 @@ export function getGroup(item: MediaItem): MediaGroup {
 
 export const categoryOrder: Record<MediaGroup, MediaCategory[]> = {
   cinematic: ["ads", "storytelling", "promos", "venuePromos", "viral", "shoots", "musicVideo", "musicPromo"],
-  reels: ["promos", "venuePromos", "eventArtwork", "viralHooks", "viral", "shoots", "avatar", "videoEdits", "motionGraphics", "nationalDay"],
+  reels: ["promos", "venuePromos", "realEstateAds", "eventArtwork", "viralHooks", "viral", "shoots", "avatar", "videoEdits", "motionGraphics", "nationalDay"],
 };
 
 export function getMediaSections(group: MediaGroup) {
