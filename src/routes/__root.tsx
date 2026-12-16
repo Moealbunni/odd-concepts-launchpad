@@ -144,7 +144,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           },
           url: `${SITE_URL}/`,
           logo: `${SITE_URL}/brand/icon-512.png`,
-          sameAs: [siteConfig.whatsappUrl],
+          sameAs: [siteConfig.whatsappUrl, siteConfig.instagramUrl],
         }),
       },
     ],
