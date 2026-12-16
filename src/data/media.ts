@@ -188,7 +188,7 @@ export const mediaItems: MediaItem[] = [
   { id: "m-5015", title: "Venue Photoshoot", ratio: 1080 / 1936, category: "shoots", videoUrl: v5015.url, posterUrl: p5015.url },
   { id: "m-room44reel", title: "Venue Promo", ratio: 1080 / 1920, category: "venuePromos", videoUrl: vRoom44Reel.url, posterUrl: pRoom44Reel.url },
   { id: "m-4519", title: "Story Telling", ratio: 1930 / 1080, category: "storytelling", videoUrl: v4519.url, posterUrl: p4519.url },
-  { id: "m-3761", title: "Futuristic Promo", ratio: 1080 / 1920, category: "promos", videoUrl: v3761.url, posterUrl: p3761.url },
+  { id: "m-3761", title: "Futuristic Promo", ratio: 1080 / 1920, category: "shoots", videoUrl: v3761.url, posterUrl: p3761.url },
   { id: "m-3694", title: "Modeling Photoshoot", ratio: 1440 / 2560, category: "shoots", videoUrl: v3694.url, posterUrl: p3694.url },
   { id: "m-verajordan", title: "Vera Tulum — Jordan John", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vVeraJordan.url, posterUrl: pVeraJordan.url },
   { id: "m-veraandor", title: "Vera Tulum — Andor Gabriel", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vVeraAndor.url, posterUrl: pVeraAndor.url },

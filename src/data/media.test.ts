@@ -3,6 +3,15 @@ import { strict as assert } from "node:assert";
 import { getGroup, getMediaSections, mediaItems } from "./media";
 
 describe("Work media organization", () => {
+  test("the futuristic screen-room video belongs to Shoots in Reels, not Company Promos", () => {
+    const item = mediaItems.find((entry) => entry.id === "m-3761");
+    if (!item) throw new Error("Missing m-3761");
+    assert.equal(item.category, "shoots");
+    assert.equal(getGroup(item), "reels");
+    const sections = getMediaSections("reels");
+    assert.ok(sections.find((section) => section.category === "shoots")?.items.some((entry) => entry.id === item.id));
+    assert.equal(sections.find((section) => section.category === "promos")?.items.some((entry) => entry.id === item.id), false);
+  });
   test("the five uploaded Gypsy Disco and Vera videos join event artwork reels", () => {
     const ids = ["m-gypsyshush", "m-gypsysearch", "m-veraannette", "m-veralidiia", "m-verasintea"];
     const section = getMediaSections("reels").find((entry) => entry.category === "eventArtwork");

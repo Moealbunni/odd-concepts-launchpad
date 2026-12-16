@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Move the screenshot’s screen-room video from Company Promos to Shoots in Reels.
+- [x] Verify the corrected category and playback on desktop/mobile.
+- [ ] Publish the verified correction.
+
 - [x] Fix shared mobile header, floating Oddy control, button fit and homepage spacing.
 - [x] Verify all pages in English/Arabic on phones and tablets; 128 layout combinations and service/menu/chat controls passed.
 - [x] Request publication of the verified mobile fixes.
