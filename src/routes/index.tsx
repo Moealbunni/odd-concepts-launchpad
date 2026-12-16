@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { siteConfig } from "@/config/site";
 import { Container } from "@/components/primitives/Container";
@@ -17,18 +18,12 @@ import skylineAsset from "@/assets/media/dubai-skyline.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [
-      { title: siteConfig.seo.defaultTitle },
-      { name: "description", content: siteConfig.seo.defaultDescription },
-      { property: "og:title", content: siteConfig.seo.defaultTitle },
-      { property: "og:description", content: siteConfig.seo.defaultDescription },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: skylineAsset.url },
-      { name: "twitter:image", content: skylineAsset.url },
-      { property: "og:url", content: "/" },
-    ],
-    links: [{ rel: "canonical", href: "/" }],
+    ...pageHead({
+      path: "/",
+      title: "Odd Concepts Digital — Digital Growth Studio in Dubai",
+      description:
+        "Dubai digital growth studio: website design, Google Business Profile visibility, AI video ads, UGC content and Meta ads for UAE businesses.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

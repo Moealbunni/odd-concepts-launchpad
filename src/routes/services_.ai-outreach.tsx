@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, Check, ShieldCheck } from "lucide-react";
 import { Section } from "@/components/primitives/Section";
@@ -14,27 +15,12 @@ const PAGE_URL = "https://oddconceptsdigital.com/services/ai-outreach";
 
 export const Route = createFileRoute("/services_/ai-outreach")({
   head: () => ({
-    meta: [
-      { title: "AI Outreach Autopilot — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "We find your ideal customers, contact them for you and handle the follow-up — so new enquiries keep arriving without you chasing.",
-      },
-      {
-        property: "og:title",
-        content: "AI Outreach Autopilot — Odd Concepts Digital",
-      },
-      {
-        property: "og:description",
-        content:
-          "We find your ideal customers, contact them for you and handle the follow-up — so new enquiries keep arriving without you chasing.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/services/ai-outreach" },
-    ],
-    links: [{ rel: "canonical", href: "/services/ai-outreach" }],
+    ...pageHead({
+      path: "/services/ai-outreach",
+      title: "AI Outreach Autopilot — Automated Lead Outreach, UAE",
+      description:
+        "AI Outreach Autopilot finds your ideal customers, contacts them and handles the follow-up, so new enquiries keep arriving without you chasing.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

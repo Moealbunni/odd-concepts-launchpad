@@ -29,9 +29,9 @@ export const siteConfig = {
     { key: "terms", href: "/terms" as const },
   ],
   seo: {
-    defaultTitle: "Odd Concepts Digital — Premium Digital Growth Studio",
+    defaultTitle: "Odd Concepts Digital — Digital Growth Studio in Dubai",
     defaultDescription:
-      "Premium websites, sharper visibility and modern content that help ambitious local businesses turn attention into trust, enquiries and customers.",
+      "Dubai digital growth studio: website design, Google Business Profile visibility, AI video ads, UGC content and Meta ads for UAE businesses.",
   },
 } as const;
 

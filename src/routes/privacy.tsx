@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -6,20 +7,12 @@ import { useT } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
-    meta: [
-      { title: "Privacy — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "How Odd Concepts Digital handles the information you share through our website and Growth Plan form.",
-      },
-      { property: "og:title", content: "Privacy — Odd Concepts Digital" },
-      { property: "og:description", content: "How Odd Concepts Digital handles the information you share through our website and Growth Plan form." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/privacy" },
-    ],
-    links: [{ rel: "canonical", href: "/privacy" }],
+    ...pageHead({
+      path: "/privacy",
+      title: "Privacy Policy — Odd Concepts Digital",
+      description:
+        "How Odd Concepts Digital handles the information you share through our website and the free Growth Plan form.",
+    }),
   }),
   component: PrivacyPage,
 });

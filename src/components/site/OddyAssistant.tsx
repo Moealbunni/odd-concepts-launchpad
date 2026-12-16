@@ -112,7 +112,7 @@ export function OddyAssistant() {
           className="gradient-bg brand-button-primary fixed z-40 size-14 gap-0 rounded-full p-1 text-primary-foreground ring-2 ring-highlight-border ring-offset-2 ring-offset-background transition-transform hover:-translate-y-0.5 motion-reduce:hover:translate-y-0 sm:h-auto sm:w-auto sm:gap-3 sm:py-1.5 sm:pe-5 sm:ps-1.5"
           style={{ insetInlineEnd: "max(1rem, env(safe-area-inset-right))", bottom: "max(1rem, env(safe-area-inset-bottom))" }}
         >
-          <img src={oddyAvatar} alt="" width={48} height={48} className="size-12 shrink-0 drop-shadow-lg" />
+          <img src={oddyAvatar} alt={t.oddy.avatarAlt} width={48} height={48} className="size-12 shrink-0 drop-shadow-lg" />
           <span className="hidden flex-col items-start leading-tight sm:flex">
             <span className="text-sm font-semibold">{t.oddy.open}</span>
             <span className="text-xs font-normal opacity-80">{t.oddy.role}</span>
@@ -129,7 +129,7 @@ export function OddyAssistant() {
           className="fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col overflow-hidden overscroll-contain bg-card sm:inset-x-auto sm:top-auto sm:end-6 sm:bottom-6 sm:h-[min(640px,calc(100dvh-3rem))] sm:w-[400px] sm:rounded-2xl sm:border sm:border-highlight-border sm:shadow-2xl"
         >
           <header className="flex shrink-0 items-center gap-3 border-b border-border px-4 py-3" style={{ paddingTop: "max(0.75rem, env(safe-area-inset-top))" }}>
-            <img src={oddyAvatar} alt="" width={40} height={40} className="size-10" />
+            <img src={oddyAvatar} alt={t.oddy.avatarAlt} width={40} height={40} className="size-10" />
             <div className="min-w-0 flex-1">
               <p className="font-semibold text-foreground">{t.oddy.name}</p>
               <p className="truncate text-xs text-muted-foreground">{t.oddy.role}</p>

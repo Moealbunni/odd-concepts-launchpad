@@ -2,15 +2,17 @@ import type { ReactNode } from "react";
 import { SiteHeader } from "./SiteHeader";
 import { SiteFooter } from "./SiteFooter";
 import { OddyAssistant } from "./OddyAssistant";
+import { useT } from "@/i18n/LanguageContext";
 import studioBackground from "@/assets/studio-background.jpg";
 
 export function SiteLayout({ children }: { children: ReactNode }) {
+  const t = useT();
   return (
     <div className="site-surface relative isolate flex min-h-screen flex-col bg-background">
       <div aria-hidden="true" className="studio-backdrop-lines pointer-events-none absolute inset-0 -z-10" />
       <img
         src={studioBackground}
-        alt=""
+        alt={t.oddy.backdropAlt}
         aria-hidden="true"
         width={1536}
         height={1024}

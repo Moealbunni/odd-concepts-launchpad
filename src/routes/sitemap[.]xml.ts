@@ -3,6 +3,10 @@ import type {} from "@tanstack/react-start";
 
 const BASE_URL = "https://oddconceptsdigital.com";
 
+// Fixed date of the last content/metadata change to these pages. Update by hand
+// when a page meaningfully changes; never derive it from the build or request time.
+const LAST_MODIFIED = "2026-12-16";
+
 interface SitemapEntry {
   path: string;
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
@@ -30,6 +34,7 @@ export const Route = createFileRoute("/sitemap.xml")({
             [
               `  <url>`,
               `    <loc>${BASE_URL}${e.path}</loc>`,
+              `    <lastmod>${LAST_MODIFIED}</lastmod>`,
               e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
               e.priority ? `    <priority>${e.priority}</priority>` : null,
               `  </url>`,

@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -6,20 +7,12 @@ import { useT } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({
-    meta: [
-      { title: "Terms — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "The terms under which the Odd Concepts Digital website is provided.",
-      },
-      { property: "og:title", content: "Terms — Odd Concepts Digital" },
-      { property: "og:description", content: "The terms under which the Odd Concepts Digital website is provided." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/terms" },
-    ],
-    links: [{ rel: "canonical", href: "/terms" }],
+    ...pageHead({
+      path: "/terms",
+      title: "Terms of Use — Odd Concepts Digital",
+      description:
+        "The terms under which the Odd Concepts Digital website and its free Growth Plan request form are provided.",
+    }),
   }),
   component: TermsPage,
 });

@@ -18,3 +18,5 @@
 - Keep Apps work in a dedicated bilingual section using imported phone mockups, separate from website links and automation capabilities so supplied app imagery is not presented as an invented live launch.
 - The Oddy assistant builds its knowledge from the bilingual translations dictionary and siteConfig at request time, so website copy changes automatically reach its answers.
 - Oddy calls OpenAI directly with OPENAI_API_KEY when set (falls back to Lovable AI Gateway); the run-id header wrapper is Lovable-only because it blocks until a gateway run id arrives.
+- Every route builds its head tags through pageHead in src/config/seo.ts, so title, description, absolute canonical, og:url and a 1200x630 share image stay consistent and self-referencing on the public domain.
+- Sitemap lastmod is a hand-maintained fixed date, never derived from build or request time, so crawlers only see a new date when pages really change.

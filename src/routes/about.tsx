@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -6,30 +7,18 @@ import { BrandButton } from "@/components/primitives/BrandButton";
 import { FinalCta } from "@/components/home/FinalCta";
 import { siteConfig } from "@/config/site";
 import { useT } from "@/i18n/LanguageContext";
+import palmShareAsset from "@/assets/media/palm-jumeirah-share.jpg.asset.json";
 import palmAsset from "@/assets/media/palm-jumeirah-aerial.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
-    meta: [
-      { title: "About — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "A Dubai-based digital growth studio helping ambitious local businesses turn attention into customers — honestly, and without borrowed proof.",
-      },
-      { property: "og:title", content: "About — Odd Concepts Digital" },
-      {
-        property: "og:description",
-        content:
-          "A Dubai-based digital growth studio helping ambitious local businesses turn attention into customers.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: palmAsset.url },
-      { name: "twitter:image", content: palmAsset.url },
-      { property: "og:url", content: "/about" },
-    ],
-    links: [{ rel: "canonical", href: "/about" }],
+    ...pageHead({
+      path: "/about",
+      title: "About Odd Concepts Digital — Growth Studio in Dubai",
+      description:
+        "Odd Concepts Digital is a Dubai-based digital growth studio helping ambitious local businesses turn attention into trust, enquiries and customers.",
+      image: palmShareAsset.url,
+    }),
   }),
   component: AboutPage,
 });

@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { siteConfig } from "../config/site";
+import { SITE_URL } from "../config/seo";
 import { SiteLayout } from "../components/site/SiteLayout";
 import { ConsentBanner } from "../components/site/ConsentBanner";
 import { LanguageProvider } from "../i18n/LanguageContext";
@@ -141,7 +142,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             addressLocality: "Dubai",
             addressCountry: "AE",
           },
-          url: "/",
+          url: `${SITE_URL}/`,
+          logo: `${SITE_URL}/brand/icon-512.png`,
           sameAs: [siteConfig.whatsappUrl],
         }),
       },

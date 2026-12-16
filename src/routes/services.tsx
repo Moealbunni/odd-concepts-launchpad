@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -8,24 +9,12 @@ import { useT } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
-    meta: [
-      { title: "Services — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "One connected system — websites, visibility, content, ads and an AI receptionist — that turns attention into customers.",
-      },
-      { property: "og:title", content: "Services — Odd Concepts Digital" },
-      {
-        property: "og:description",
-        content:
-          "One connected system — websites, visibility, content, ads and an AI receptionist — that turns attention into customers.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/services" },
-    ],
-    links: [{ rel: "canonical", href: "/services" }],
+    ...pageHead({
+      path: "/services",
+      title: "Website Design, AI Video Ads & Meta Ads UAE | Services",
+      description:
+        "Website design, Google Business Profile, UGC content, AI video ads, Meta, TikTok and Google ads, plus AI automation, run as one system for UAE businesses.",
+    }),
   }),
   component: ServicesPage,
 });

@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -7,23 +8,12 @@ import { useT } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/free-growth-plan")({
   head: () => ({
-    meta: [
-      { title: "Free Growth Plan — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "Get a free Growth Plan tailored to your business — no pressure, no obligation.",
-      },
-      {
-        property: "og:title",
-        content: "Free Growth Plan — Odd Concepts Digital",
-      },
-      { property: "og:description", content: "Get a free Growth Plan tailored to your business — no pressure, no obligation." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/free-growth-plan" },
-    ],
-    links: [{ rel: "canonical", href: "/free-growth-plan" }],
+    ...pageHead({
+      path: "/free-growth-plan",
+      title: "Free Growth Plan for Your Business — Odd Concepts Digital",
+      description:
+        "Request a free Growth Plan for your UAE business: clear next steps for your website, visibility, content and ads. No pressure, no obligation.",
+    }),
   }),
   component: FreeGrowthPlanPage,
 });

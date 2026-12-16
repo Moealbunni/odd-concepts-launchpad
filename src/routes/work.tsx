@@ -1,3 +1,4 @@
+import { pageHead } from "@/config/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { Section } from "@/components/primitives/Section";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
@@ -12,24 +13,12 @@ import { useT } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/work")({
   head: () => ({
-    meta: [
-      { title: "Work — Odd Concepts Digital" },
-      {
-        name: "description",
-        content:
-          "Real work, shipped and in use — live client websites, Instagram accounts we run, and our own production work.",
-      },
-      { property: "og:title", content: "Work — Odd Concepts Digital" },
-      {
-        property: "og:description",
-        content:
-          "Live client websites, Instagram accounts we run, and real production work.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/work" },
-    ],
-    links: [{ rel: "canonical", href: "/work" }],
+    ...pageHead({
+      path: "/work",
+      title: "Our Work — Websites, Apps, Reels & Video Ads, Dubai",
+      description:
+        "Live client websites, apps, Instagram accounts we run, reels, AI video ads and cinematic promos produced by Odd Concepts Digital in Dubai.",
+    }),
   }),
   component: WorkPage,
 });
