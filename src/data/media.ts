@@ -132,6 +132,16 @@ import vOrionSky from "@/assets/media/orionsky_jvc.mp4.asset.json";
 import pOrionSky from "@/assets/media/orionsky_jvc.jpg.asset.json";
 import vEtihadRail from "@/assets/media/etihad_rail_al_reem_web.mp4.asset.json";
 import pEtihadRail from "@/assets/media/etihad_rail_al_reem.jpg.asset.json";
+import vGypsyShush from "@/assets/media/gypsy_shush_event.mp4.asset.json";
+import pGypsyShush from "@/assets/media/gypsy_shush_event.jpg.asset.json";
+import vGypsySearch from "@/assets/media/gypsy_word_search_event.mp4.asset.json";
+import pGypsySearch from "@/assets/media/gypsy_word_search_event.jpg.asset.json";
+import vAnnette from "@/assets/media/annette_event.mp4.asset.json";
+import pAnnette from "@/assets/media/annette_event.jpg.asset.json";
+import vLidiia from "@/assets/media/lidiia_event.mp4.asset.json";
+import pLidiia from "@/assets/media/lidiia_event.jpg.asset.json";
+import vSintea from "@/assets/media/vera_sintea_event.mp4.asset.json";
+import pSintea from "@/assets/media/vera_sintea_event.jpg.asset.json";
 
 export type MediaGroup = "cinematic" | "reels";
 export type MediaCategory = "ads" | "storytelling" | "promos" | "venuePromos" | "realEstateAds" | "avatar" | "videoEdits" | "eventArtwork" | "viral" | "shoots" | "musicVideo" | "musicPromo" | "viralHooks" | "motionGraphics" | "nationalDay";
@@ -213,6 +223,11 @@ export const mediaItems: MediaItem[] = [
   { id: "m-spockartwork", title: "Spock — Event Artwork", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork.url, posterUrl: pSpockArtwork.url },
   { id: "m-spockartwork2", title: "Spock — Event Artwork II", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSpockArtwork2.url, posterUrl: pSpockArtwork2.url },
   { id: "m-spockartwork3", title: "Spock — Event Artwork III", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vSpockArtwork3.url, posterUrl: pSpockArtwork3.url },
+  { id: "m-gypsyshush", title: "Gypsy Disco — Shush", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vGypsyShush.url, posterUrl: pGypsyShush.url },
+  { id: "m-gypsysearch", title: "Gypsy Disco — Word Search", ratio: 1080 / 1920, category: "eventArtwork", videoUrl: vGypsySearch.url, posterUrl: pGypsySearch.url },
+  { id: "m-veraannette", title: "Vera Tulum — Annette", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vAnnette.url, posterUrl: pAnnette.url },
+  { id: "m-veralidiia", title: "Vera Tulum — Lidiia", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vLidiia.url, posterUrl: pLidiia.url },
+  { id: "m-verasintea", title: "Vera Tulum — Sintea", ratio: 720 / 1280, category: "eventArtwork", videoUrl: vSintea.url, posterUrl: pSintea.url },
   { id: "m-natlebanon", title: "Lebanon Independence Day", ratio: 720 / 1280, category: "nationalDay", videoUrl: vNatLebanon.url, posterUrl: pNatLebanon.url },
   { id: "m-natuae", title: "UAE National Day", ratio: 720 / 1280, category: "nationalDay", videoUrl: vNatUae.url, posterUrl: pNatUae.url },
 ];

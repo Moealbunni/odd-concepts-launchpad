@@ -3,6 +3,20 @@ import { strict as assert } from "node:assert";
 import { getGroup, getMediaSections, mediaItems } from "./media";
 
 describe("Work media organization", () => {
+  test("the five uploaded Gypsy Disco and Vera videos join event artwork reels", () => {
+    const ids = ["m-gypsyshush", "m-gypsysearch", "m-veraannette", "m-veralidiia", "m-verasintea"];
+    const section = getMediaSections("reels").find((entry) => entry.category === "eventArtwork");
+    assert.deepEqual(section?.items.slice(-5).map((item) => item.id), ids);
+    for (const id of ids) {
+      const item = mediaItems.find((entry) => entry.id === id);
+      if (!item) throw new Error(`Missing ${id}`);
+      assert.equal(item.category, "eventArtwork");
+      assert.equal(item.ratio, 9 / 16);
+      assert.equal(getGroup(item), "reels");
+      assert.ok(item.videoUrl.endsWith(".mp4"));
+      assert.ok(item.posterUrl.endsWith(".jpg"));
+    }
+  });
   test("both uploaded Vera videos are event-artwork reels", () => {
     for (const id of ["m-verajordan", "m-veraandor"]) {
       const item = mediaItems.find((media) => media.id === id);
@@ -24,7 +38,8 @@ describe("Work media organization", () => {
   test("the company mascot video belongs to company promos, not storytelling", () => {
     const item = mediaItems.find((media) => media.id === "m-amer");
     assert.equal(item?.category, "promos");
-    assert.equal(getGroup(item!), "cinematic");
+    if (!item) throw new Error("Missing m-amer");
+    assert.equal(getGroup(item), "cinematic");
   });
   test("the second uploaded music video joins the Music Video section in cinematic", () => {
     const item = mediaItems.find((media) => media.id === "m-musicvideo2");

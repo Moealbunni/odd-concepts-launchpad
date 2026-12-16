@@ -82,3 +82,7 @@
 
 - [x] Add Object1 to Our Clients and four videos to a Real Estate Ads section in Reels.
 - [x] Verify playback and English/Arabic layouts, then publish.
+
+- [x] Add the five uploaded videos to Reels → Event Artwork.
+- [x] Verify all five videos play and fit in English/Arabic on desktop/mobile.
+- [ ] Publish the checked update.
