@@ -85,4 +85,4 @@
 
 - [x] Add the five uploaded videos to Reels → Event Artwork.
 - [x] Verify all five videos play and fit in English/Arabic on desktop/mobile.
-- [ ] Publish the checked update.
+- [x] Request publication of the checked update.
